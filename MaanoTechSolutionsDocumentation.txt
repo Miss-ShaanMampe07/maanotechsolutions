@@ -1,0 +1,145 @@
+Maano Tech Solutions Website Documentation
+Version: 1.0
+Date: January 2026
+Created by: Mampe Shaan Motsholane
+________________________________________
+Table of Contents
+1.	Introduction
+2.	Website Overview
+3.	File Structure
+4.	Design System
+5.	Page-by-Page Guide
+6.	Customization Guide
+7.	Deployment Instructions
+8.	Maintenance and Updates
+9.	Troubleshooting
+10.	Browser Compatibility
+________________________________________
+Introduction
+This documentation provides a comprehensive guide to the Maano Tech Solutions website. The site features a modern, professional design with embedded CSS and JavaScript, making it easy to deploy and maintain.
+Key Features
+•	Modern tech aesthetic with a dark theme, blue gradients, and animations
+•	Fully responsive on desktop, tablet, and mobile devices
+•	Self-contained pages with embedded CSS and JavaScript
+•	Professional typography using Syne and Outfit fonts
+•	Interactive elements such as hover effects, smooth scrolling, and form validation
+•	Accessibility support with ARIA labels and keyboard navigation
+________________________________________
+Website Overview
+The website consists of three main pages:
+1.	Homepage (index-complete.html) – Landing page with hero section, features, and enquiry form
+2.	About Page (about.html) – Company information, mission, values, and team
+3.	Contact Page (contact.html) – Contact information and enquiry form
+Technology Stack
+•	HTML5 for semantic markup
+•	CSS3 for styling, animations, and responsiveness
+•	JavaScript ES6 for interactive functionality
+•	Google Fonts for typography
+•	Font Awesome for icons
+________________________________________
+File Structure
+website/
+index-complete.html – Homepage
+about.html – About Us page
+contact.html – Contact page
+assets/ – Optional additional files
+images/ – Logos and background images
+documents/ – PDFs and brochures
+File Naming
+Update internal links if files are renamed.
+Navigation structure uses index.html or index-complete.html for the homepage, about.html for About, and contact.html for Contact.
+________________________________________
+Design System
+Color Palette
+Primary Blue: #0066ff
+Primary Dark: #0052cc
+Primary Light: #3385ff
+Secondary Cyan: #00d4ff
+Accent Purple: #7c3aed
+Dark Background: #0a0e27
+Dark Surface: #131829
+Dark Elevated: #1a1f3a
+Text Primary: #ffffff
+Text Secondary: #94a3b8
+Text Tertiary: #64748b
+Typography
+Display font used for headings is Syne.
+Body font used for content is Outfit.
+Font Sizes
+Hero title uses responsive scaling between 2.5rem and 5.5rem.
+Section titles scale between 2rem and 3.5rem.
+Body text uses 1rem.
+Small text uses 0.875rem.
+Spacing System
+Extra small spacing: 0.5rem
+Small spacing: 1rem
+Medium spacing: 1.5rem
+Large spacing: 2rem
+Extra large spacing: 3rem
+Double extra large spacing: 4rem
+Triple extra large spacing: 6rem
+Border Radius
+Small radius: 0.5rem
+Medium radius: 1rem
+Large radius: 1.5rem
+Extra large radius: 2rem
+________________________________________
+Page-by-Page Guide
+Homepage (index-complete.html)
+Sections include a fixed header with navigation, a hero section with animated background and call-to-action buttons, a features section with six service cards, an enquiry section with a form, a chatbot, and a footer.
+Key homepage features include scroll animations, form validation, smooth scrolling, and header style changes on scroll.
+________________________________________
+About Page (about.html)
+Sections include a hero section, company overview cards, services overview, team section, and footer.
+Key features include scroll animations, interactive service tags, and consistent styling.
+________________________________________
+Contact Page (contact.html)
+Sections include a contact hero with contact details, an enquiry form section, and footer.
+Key features include clickable contact links, hover animations, form validation, and success messages.
+________________________________________
+Customization Guide
+Colours can be changed by editing CSS variables in the root section of each HTML file.
+Text content can be updated directly within HTML tags.
+Contact details such as email, phone, and location can be modified in the contact section.
+Sections can be added or removed by deleting or duplicating section blocks.
+Navigation links must be updated consistently across all pages.
+Fonts can be changed by replacing Google Fonts links and updating CSS font variables.
+Animations can be reduced or disabled by modifying transition durations or disabling animations globally.
+________________________________________
+Deployment Instructions
+Option 1: Web hosting services such as Netlify, Vercel, GitHub Pages, Hostinger, or Bluehost. Upload all files and configure a domain if required.
+Option 2: Traditional web server using FTP. Upload files to the public_html or www directory and set permissions.
+Option 3: Local testing by opening files directly or running a local server using Python.
+Pre-deployment checklist includes verifying contact details, testing forms, checking links, testing responsiveness, and validating HTML.
+________________________________________
+Maintenance and Updates
+Monthly tasks include reviewing content, checking links, testing forms, and reviewing analytics.
+Quarterly tasks include updating service descriptions, team details, and checking compatibility.
+Annual tasks include performance optimization, content audits, and optional design refreshes.
+________________________________________
+Troubleshooting
+Common issues include fonts not loading, animations not working, forms failing to submit, broken navigation links, mobile layout issues, and chatbot errors.
+Solutions typically involve checking browser console errors, verifying file names, and clearing cache.
+________________________________________
+Browser Compatibility
+Fully supported browsers include modern versions of Chrome, Firefox, Safari, Edge, and Opera.
+Mobile support includes iOS Safari, Chrome Mobile, Samsung Internet, and Firefox Mobile.
+The website uses CSS Grid, Flexbox, custom properties, animations, JavaScript ES6, and Intersection Observer.
+Fallbacks include system fonts, reduced animations, and semantic HTML.
+________________________________________
+Support and Resources
+Help can be obtained by reviewing documentation, checking browser console errors, and consulting online resources.
+Useful tools include Font Awesome, Google Fonts, HTML and CSS validators, and responsive testing tools.
+________________________________________
+Version History
+Version 1.0 released January 2026.
+Initial release with three main pages, responsive design, embedded CSS and JavaScript, and modern aesthetic.
+________________________________________
+Security Considerations
+Best practices include input sanitization, CAPTCHA implementation, HTTPS usage, email protection, regular updates, and secure hosting configurations.
+________________________________________
+Conclusion
+This website provides a professional and modern foundation for Maano Tech Solutions. The design is easy to deploy, maintain, and customize. Regular testing, backups, and content updates are recommended.
+Document End
+For updates or questions about this documentation, please contact the development team.
+
